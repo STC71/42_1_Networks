@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../0_Tensors/imgs/banner_0.png" alt="Piscine Deep Learning — 1 · Networks" width="100%">
+  <img src="../1_Networks/imgs/banner_0.png" alt="Piscine Deep Learning — 1 · Networks" width="100%">
 </p>
 
 > **Resumen:** ensamblamos neuronas en un perceptrón multicapa y entrenamos
@@ -13,16 +13,17 @@
 
 ## 🧭 Índice
 
-- [Auditoría del subject](#-subject-audit--auditoría-del-subject)
-- [Prólogo](#-prólogo)
-- [Reglas generales](#-reglas-generales)
-- [Ejercicios](#-ejercicios)
+- [🧭 Índice](#-índice)
+- [🔎 Subject audit / Auditoría del subject](#-subject-audit--auditoría-del-subject)
+- [📖 Prólogo](#-prólogo)
+- [📋 Reglas generales](#-reglas-generales)
+- [🏋️ Ejercicios](#️-ejercicios)
   - [Exercise 00 — Build an MLP](#exercise-00--build-an-mlp)
   - [Exercise 01 — Activations](#exercise-01--activations)
   - [Exercise 02 — One optimization step](#exercise-02--one-optimization-step)
   - [Exercise 03 — Training loop](#exercise-03--training-loop)
   - [Exercise 04 — Dataset, batching and regularization](#exercise-04--dataset-batching-and-regularization)
-- [Comprobación local](#-comprobación-local)
+- [🧪 Comprobación local](#-comprobación-local)
 
 **Ruta:** [← Tensors](../0_Tensors/README.md) ·
 [🏠 Índice de la piscine](../README.md) · [Vision →](../2_Vision/README.md)
